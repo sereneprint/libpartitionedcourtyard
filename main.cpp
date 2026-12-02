@@ -38,20 +38,32 @@ void swap_values() {
     (void)b;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int amber_maple();
-extern "C" void prime_orbit();
-extern "C" void cedar_beacon();
-extern "C" void prime_meadow();
-extern "C" void misty_ripple();
+extern "C" void calm_compass();
+extern "C" void sable_lantern();
 
 int main() {
     triangular_number();
     digit_product();
     least_multiple();
     swap_values();
-    prime_orbit();
-    cedar_beacon();
-    prime_meadow();
-    misty_ripple();
+    count_multiples();
+    sum_range();
+    calm_compass();
+    sable_lantern();
     return amber_maple();
 }
