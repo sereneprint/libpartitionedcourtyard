@@ -29,15 +29,6 @@ void least_multiple() {
     (void)lcm;
 }
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
 void count_multiples() {
     int count = 0;
     for (int i = 1; i <= 100; ++i) {
@@ -46,24 +37,20 @@ void count_multiples() {
     (void)count;
 }
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 extern "C" int amber_maple();
-extern "C" void calm_compass();
-extern "C" void sable_lantern();
+extern "C" void gentle_harbor();
+extern "C" void golden_marble();
+extern "C" void still_kite();
+extern "C" void lucid_delta();
 
 int main() {
     triangular_number();
     digit_product();
     least_multiple();
-    swap_values();
     count_multiples();
-    sum_range();
-    calm_compass();
-    sable_lantern();
+    gentle_harbor();
+    golden_marble();
+    still_kite();
+    lucid_delta();
     return amber_maple();
 }
